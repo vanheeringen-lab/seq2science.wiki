@@ -1,5 +1,5 @@
 # Snakemake-Workflows
-The time of hacking shell scripts into a pipeline, less stable than the average house of cards, is no more! This repository is the attempt of the *vanheeringen lab* to generate an all encompassing collection of pipelines which can be used by complete beginners to bioinformatics, and experienced bioinformatics 
+The time of hacking shell scripts into a pipeline, less stable than the average house of cards, is no more! This repository is the attempt of the *vanheeringen lab* to generate an all encompassing collection of pipelines which can be used by complete beginners to bioinformatics, and experienced bioinformaticians. 
 
 Automate the boring stuff with ~~Python~~ [Snakemake](https://snakemake.readthedocs.io/en/stable/)! These workflows are all based on snakemake, allowing for **reproducible** and **scalable** workflows. 
 * Automated installation of dependencies in self-contained environments through [anaconda](https://www.anaconda.com/)
