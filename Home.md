@@ -4,7 +4,7 @@ The time of hacking shell scripts into a pipeline, less stable than the average 
 Automate the boring stuff with ~~Python~~ [Snakemake](https://snakemake.readthedocs.io/en/stable/)! These workflows are all based on snakemake, allowing for **reproducible** and **scalable** workflows. 
 * Automated installation of dependencies in self-contained environments through [anaconda](https://www.anaconda.com/)
 * Re-running the pipeline, either with a new configuration or new samples, is effortless
-* Can be run either on personal computers or superclusters, e.g. [surfsara](https://www.surf.nl/dienstverlening-support/diensten-afnemen-van-surfsara), with minimal finetuning
+* Can be run either on personal computers or superclusters, e.g. surfsara, with minimal finetuning
 * Is an extension on the Python language, which means easy to read (and maintain)
 
 Some of our cool features:
