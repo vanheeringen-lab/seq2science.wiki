@@ -1,1 +1,0 @@
-[Snakemake profiles](https://snakemake.readthedocs.io/en/stable/executable.html#profiles) make using snakemake (and thus these workflows) even easier! Take a look at our [snakemake-profiles](https://github.com/vanheeringen-lab/snakemake-profiles) repository for easy-to-install defaults.
